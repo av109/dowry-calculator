@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dowry Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="calculator-container">
+      <div class="calculator-header">
+        <h1>Dowry Calculator</h1>
+        <p>A satirical take on dowry calculations</p>
+      </div>
+
+      <div class="calculator-body">
+        <form id="dowryForm" class="form-container">
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input
+              type="number"
+              id="age"
+              name="age"
+              min="18"
+              max="99"
+              required
+              placeholder="Enter your age"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="salary">Annual Salary (₹)</label>
+            <input
+              type="number"
+              id="salary"
+              name="salary"
+              min="0"
+              required
+              placeholder="Enter annual income"
+            />
+          </div>
+
+          <div class="checkbox-group">
+            <div class="checkbox-item">
+              <input type="checkbox" id="house" name="house" />
+              <label for="house">Owns House</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="car" name="car" />
+              <label for="car">Owns Car</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="area">Residence Area</label>
+            <select id="area" name="area" required>
+              <option value="urban">Urban</option>
+              <option value="rural">Rural</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="educationExpense">Education Expenses (₹)</label>
+            <input
+              type="number"
+              id="educationExpense"
+              name="educationExpense"
+              min="0"
+              required
+              placeholder="Enter education costs"
+            />
+          </div>
+
+          <button type="submit" id="calculateBtn" class="btn">
+            Calculate Dowry
+          </button>
+        </form>
+
+        <div id="resultContainer" class="result-container hidden">
+          <div class="result-label">Estimated Dowry Amount</div>
+          <div class="result-amount" id="resultAmount">₹0</div>
+          <p class="disclaimer">
+            Note: This is a satirical calculation and not meant to be taken
+            seriously. We strongly oppose the practice of dowry.
+          </p>
+          <button
+            id="resetBtn"
+            class="btn"
+            style="
+              background: transparent;
+              border: 1px solid var(--accent);
+              color: var(--accent);
+              margin-top: 20px;
+            "
+          >
+            Start New Calculation
+          </button>
+        </div>
+      </div>
+
+      <div class="calculator-footer">
+        Created by
+        <a href="https://github.com/av109" class="footer-link"
+          >AayushV</a
+        >
+        • © <span id="currentYear"></span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
